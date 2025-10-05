@@ -1,0 +1,7 @@
+@RouletteApi_HostAddress = http://localhost:5139
+
+### Crear una nueva ruleta
+POST {{RouletteApi_HostAddress}}/api/roulette
+Content-Type: application/json
+
+###
